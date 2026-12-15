@@ -6,7 +6,7 @@ module.exports = {
     h1: "Terms &amp; <span>Conditions</span>",
     eyebrow: "Legal document",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Effective December 18, 2026",
+    metaDate: "Effective December 15, 2026",
     metaVersion: "Version 2.0",
     introText: `These terms are the agreement between you and David Auladell Casadevall (“we”, “us”) for using skeep. By creating an account or using the app, you accept them. If you do not agree, do not use skeep.`,
     tocTitle: "Contents",
@@ -33,7 +33,7 @@ module.exports = {
       {
         title: "What skeep is",
         body: `<p>skeep is a free minigames app for iOS and Android. It includes single-player games, turn-based duels, groups, friends and a daily challenge. These terms apply to the app and to the skeep.me website (the “Service”).</p>
-    <p>The Service is provided by David Auladell Casadevall, tax ID 40372216-V, with address at Carrer Major 33, 17165 La Cellera de Ter, Spain.</p>`
+    <p>The Service is provided by David Auladell Casadevall. Full details are in the Contact section.</p>`
       },
       {
         title: "Who can use it",
@@ -129,7 +129,7 @@ module.exports = {
     h1: "Termes i <span>Condicions</span>",
     eyebrow: "Document legal",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Vigent des del 18 de desembre de 2026",
+    metaDate: "Vigent des del 15 de desembre de 2026",
     metaVersion: "Versió 2.0",
     introText: `Aquests termes són l'acord entre tu i David Auladell Casadevall («nosaltres») per fer servir skeep. En crear un compte o fer servir l'app, els acceptes. Si no hi estàs d'acord, no facis servir skeep.`,
     tocTitle: "Continguts",
@@ -156,7 +156,7 @@ module.exports = {
       {
         title: "Què és skeep",
         body: `<p>skeep és una app gratuïta de minijocs per a iOS i Android. Inclou jocs d'un jugador, duels per torns, grups, amics i un repte diari. Aquests termes s'apliquen a l'app i al web skeep.me (el «Servei»).</p>
-    <p>El Servei l'ofereix David Auladell Casadevall, amb NIF 40372216-V i domicili a Carrer Major 33, 17165 La Cellera de Ter, Espanya.</p>`
+    <p>El Servei l'ofereix David Auladell Casadevall. Les dades completes són a l'apartat Contacte.</p>`
       },
       {
         title: "Qui el pot fer servir",
@@ -252,7 +252,7 @@ module.exports = {
     h1: "Términos y <span>Condiciones</span>",
     eyebrow: "Documento legal",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Vigente desde el 18 de diciembre de 2026",
+    metaDate: "Vigente desde el 15 de diciembre de 2026",
     metaVersion: "Versión 2.0",
     introText: `Estos términos son el acuerdo entre tú y David Auladell Casadevall («nosotros») para usar skeep. Al crear una cuenta o usar la app, los aceptas. Si no estás de acuerdo, no uses skeep.`,
     tocTitle: "Contenidos",
@@ -279,7 +279,7 @@ module.exports = {
       {
         title: "Qué es skeep",
         body: `<p>skeep es una app gratuita de minijuegos para iOS y Android. Incluye juegos de un jugador, duelos por turnos, grupos, amigos y un reto diario. Estos términos se aplican a la app y a la web skeep.me (el «Servicio»).</p>
-    <p>El Servicio lo ofrece David Auladell Casadevall, con NIF 40372216-V y domicilio en Carrer Major 33, 17165 La Cellera de Ter, España.</p>`
+    <p>El Servicio lo ofrece David Auladell Casadevall. Los datos completos están en el apartado Contacto.</p>`
       },
       {
         title: "Quién puede usarlo",

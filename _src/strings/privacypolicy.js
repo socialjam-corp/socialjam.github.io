@@ -6,7 +6,7 @@ module.exports = {
     h1: "Privacy <span>Policy</span>",
     eyebrow: "Legal document",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Effective December 18, 2026",
+    metaDate: "Effective December 15, 2026",
     metaVersion: "Version 2.0",
     introText: `This policy explains what personal data skeep processes, what we use it for, who we share it with and what rights you have. It applies to the skeep app for iOS and Android and to the skeep.me website.`,
     tocTitle: "Contents",
@@ -29,7 +29,7 @@ module.exports = {
     sections: [
       {
         title: "Who we are",
-        body: `<p><strong>Data controller:</strong> David Auladell Casadevall, tax ID 40372216-V, with address at Carrer Major 33, 17165 La Cellera de Ter, Spain (“we”, “us”).</p>
+        body: `<p><strong>Data controller:</strong> David Auladell Casadevall (“we”, “us”). Full details are in the Contact section.</p>
     <p>skeep is a free minigames app. You can play on your own, play turn-based duels with other people, compete in groups and take part in the daily challenge. There is no chat or messaging between users, and there are no purchases or subscriptions.</p>
     <p>For any privacy question, write to us at <a href="mailto:admin@skeep.me">admin@skeep.me</a>.</p>`
       },
@@ -126,7 +126,7 @@ module.exports = {
     h1: "Política de <span>Privacitat</span>",
     eyebrow: "Document legal",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Vigent des del 18 de desembre de 2026",
+    metaDate: "Vigent des del 15 de desembre de 2026",
     metaVersion: "Versió 2.0",
     introText: `Aquesta política explica quines dades personals tracta skeep, per a què les fem servir, amb qui les compartim i quins drets tens. S'aplica a l'app skeep per a iOS i Android i al web skeep.me.`,
     tocTitle: "Continguts",
@@ -149,7 +149,7 @@ module.exports = {
     sections: [
       {
         title: "Qui som",
-        body: `<p><strong>Responsable del tractament:</strong> David Auladell Casadevall, amb NIF 40372216-V i domicili a Carrer Major 33, 17165 La Cellera de Ter, Espanya («nosaltres»).</p>
+        body: `<p><strong>Responsable del tractament:</strong> David Auladell Casadevall («nosaltres»). Les dades completes són a l'apartat Contacte.</p>
     <p>skeep és una app gratuïta de minijocs. Pots jugar sol, fer duels per torns amb altres persones, competir en grups i participar en el repte diari. No hi ha xat ni missatges entre usuaris, i tampoc compres ni subscripcions.</p>
     <p>Per a qualsevol qüestió de privacitat, escriu-nos a <a href="mailto:admin@skeep.me">admin@skeep.me</a>.</p>`
       },
@@ -246,7 +246,7 @@ module.exports = {
     h1: "Política de <span>Privacidad</span>",
     eyebrow: "Documento legal",
     metaCompany: "David Auladell Casadevall",
-    metaDate: "Vigente desde el 18 de diciembre de 2026",
+    metaDate: "Vigente desde el 15 de diciembre de 2026",
     metaVersion: "Versión 2.0",
     introText: `Esta política explica qué datos personales trata skeep, para qué los usamos, con quién los compartimos y qué derechos tienes. Se aplica a la app skeep para iOS y Android y a la web skeep.me.`,
     tocTitle: "Contenidos",
@@ -269,7 +269,7 @@ module.exports = {
     sections: [
       {
         title: "Quiénes somos",
-        body: `<p><strong>Responsable del tratamiento:</strong> David Auladell Casadevall, con NIF 40372216-V y domicilio en Carrer Major 33, 17165 La Cellera de Ter, España («nosotros»).</p>
+        body: `<p><strong>Responsable del tratamiento:</strong> David Auladell Casadevall («nosotros»). Los datos completos están en el apartado Contacto.</p>
     <p>skeep es una app gratuita de minijuegos. Puedes jugar solo, hacer duelos por turnos con otras personas, competir en grupos y participar en el reto diario. No hay chat ni mensajes entre usuarios, y tampoco compras ni suscripciones.</p>
     <p>Para cualquier cuestión de privacidad, escríbenos a <a href="mailto:admin@skeep.me">admin@skeep.me</a>.</p>`
       },
