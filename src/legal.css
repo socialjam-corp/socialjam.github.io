@@ -284,6 +284,9 @@ section { margin-bottom: 3.5rem; }
   color: var(--text-mid);
 }
 
+/* Numbered steps; output.css resets list markers. */
+.wrapper section ol { list-style: decimal; }
+
 .wrapper li { margin-bottom: 0.45rem; }
 
 .wrapper strong { color: var(--text); }

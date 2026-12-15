@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="{{root}}src/legal.css"/>
   <link rel="stylesheet" href="{{root}}src/output.css"/>
   <link rel="icon" type="image/jpeg" href="{{root}}src/img/skeep-isotip-v1.2@192.jpg" />
-  <link rel="canonical" href="https://www.skeep.me/{{lang}}/{{pageUrl}}" />
+  <link rel="canonical" href="https://skeep.me/{{lang}}/{{pageUrl}}" />
   {{{hreflang}}}
 </head>
 <body>
@@ -33,7 +33,7 @@
   <h1>{{{h1}}}</h1>
   <div class="header-meta">
     <span class="header-meta-item">{{eyebrow}}</span>
-    <span class="header-meta-item">SocialJam S.L.</span>
+    <span class="header-meta-item">{{metaCompany}}</span>
     <span class="header-meta-item">{{metaDate}}</span>
     <span class="header-meta-item">{{metaVersion}}</span>
   </div>
@@ -41,14 +41,13 @@
 
 <div class="wrapper">
 
-  <!-- Intro warning -->
+  <!-- Intro -->
   <div class="intro-callout">
-    <span class="intro-callout-icon">⚠</span>
     <p>{{introText}}</p>
   </div>
 
   <!-- Table of Contents -->
-  <div class="toc" role="navigation" aria-label="Table of contents">
+  <div class="toc" role="navigation" aria-label="{{tocTitle}}">
     <div class="toc-title">{{tocTitle}}</div>
     <ol>
       {{{toc:s}}}

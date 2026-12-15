@@ -1,0 +1,18 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.davidauladell.skeep",
+    "sha256_cert_fingerprints": [
+          {
+            "relation": ["delegate_permission/common.handle_all_urls"],
+            "target": {
+              "namespace": "android_app",
+              "package_name": "com.davidauladell.skeep",
+              "sha256_cert_fingerprints":
+                ["53:40:2E:55:42:6F:A1:7C:CA:9B:E3:0A:44:DE:29:D7:B2:5D:D1:77:79:14:E4:46:3E:ED:62:E9:68:A4:46:49"]
+            }
+          }
+        ]
+  }
+}]

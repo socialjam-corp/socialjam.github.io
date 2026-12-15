@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) skips folders starting with "." or "_". Publish .well-known, which holds the
+# files that let skeep.me links open the app. Do not use .nojekyll instead: it would publish _src/ too.
+include:
+  - .well-known

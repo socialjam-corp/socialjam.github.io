@@ -491,3 +491,17 @@
   background: rgba(var(--brand-blue-rgb), 0.18);
   color: var(--brand-blue);
 }
+/* ── App link invitation (404.html) ── */
+.invite-message { font-weight: 400; overflow-wrap: anywhere; }
+.invite-badges { margin-top: 2.5rem; }
+a.store-badge { text-decoration: none; transition: background 0.15s ease; }
+a.store-badge:hover { background: rgba(255, 255, 255, 0.14); }
+.invite-badges--mobile { flex-direction: column; }
+.store-badge--primary,
+a.store-badge--primary:hover { order: -2; padding: 0.95rem 2rem; background: #fff; border-color: #fff; }
+.store-badge--primary .store-badge__name { font-size: 18px; }
+.store-badge--primary .store-badge__name,
+.store-badge--primary .store-badge__icon { color: #252525; }
+.invite-ios-hint { order: -1; max-width: 22rem; margin-bottom: 0.5rem; font-weight: 700; }
+.invite-note { margin-top: 2rem; font-size: 14px; }
+.invite-note a { text-decoration: underline; }

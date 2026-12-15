@@ -8,6 +8,7 @@
 //        _src/partials/*.html        shared markup
 // Writes /<lang>/<page>.html         one fully translated copy per language
 //        /<page>.html                a redirect to the visitor's language
+//        /404.html                   app-link invitation / not found, all languages in one file
 //
 // GitHub Pages (Jekyll) does not publish folders starting with "_", so _src/ stays private.
 // Written for Node 6 (no async/await, no object spread).
@@ -17,11 +18,11 @@ var fs = require('fs');
 var path = require('path');
 var os = require('os');
 
-var SITE = 'https://www.skeep.me/';
+var SITE = 'https://skeep.me/';
 var LANGS = ['ca', 'en', 'es'];
 // Fallback when neither a saved choice nor the browser's languages match a supported one.
 var DEFAULT_LANG = 'ca';
-var PAGES = ['index.html', 'contact.html', 'privacypolicy.html', 'termsconditions.html', 'beta.html', 'play.html'];
+var PAGES = ['index.html', 'contact.html', 'privacypolicy.html', 'termsconditions.html', 'delete-account.html', 'beta.html', 'play.html'];
 // Pages kept out of search results; their root redirect page gets noindex too.
 var NOINDEX = ['beta.html', 'play.html'];
 
@@ -210,5 +211,19 @@ PAGES.forEach(function (page) {
   write(path.join(OUT, page), redirectPage(page));
   written.push(page + ' (redirect)');
 });
+
+// GitHub Pages only uses one 404.html, at the root, so it carries every language and picks one itself.
+(function () {
+  var strings = require('./strings/404.js');
+  var merged = { allLangs: JSON.stringify(strings).replace(/<\//g, '<\\/') };
+  Object.keys(strings[DEFAULT_LANG]).forEach(function (k) {
+    LANGS.forEach(function (l) { if (!strings[l] || !strings[l][k]) fail('404.html [' + l + ']: missing string "' + k + '"'); });
+    merged[k] = strings[DEFAULT_LANG][k];
+  });
+  var html = render(read(path.join(SRC, 'pages', '404.html')), { page: '404.html', lang: DEFAULT_LANG, strings: merged }, {})
+    .replace(/^(<!doctype html>)\n/i, '$1\n' + banner('_src/pages/404.html') + '\n');
+  write(path.join(OUT, '404.html'), html);
+  written.push('404.html');
+})();
 
 console.log('Built ' + written.length + ' files:\n  ' + written.join('\n  '));

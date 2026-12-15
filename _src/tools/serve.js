@@ -25,7 +25,11 @@ http.createServer(function (req, res) {
   // GitHub Pages serves /ca/play.html for /ca/play.
   else if (!fs.existsSync(file) && fs.existsSync(file + '.html')) file += '.html';
   fs.readFile(file, function (err, data) {
-    if (err) { res.writeHead(404); return res.end('404'); }
+    if (err) {
+      // Like GitHub Pages: unknown addresses get 404.html, which also handles the app links (/u/, /g/…).
+      res.writeHead(404, { 'Content-Type': TYPES['.html'], 'Cache-Control': 'no-store' });
+      return res.end(fs.readFileSync(path.join(root, '404.html')));
+    }
     res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
     res.end(data);
   });

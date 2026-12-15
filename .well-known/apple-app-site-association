@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XP889K3DPT.com.davidauladell.skeep"],
+        "components": [
+          { "/": "/u/*" },
+          { "/": "/g/*" },
+          { "/": "/d/*" },
+          { "/": "/j/*" }
+        ]
+      }
+    ]
+  }
+}
