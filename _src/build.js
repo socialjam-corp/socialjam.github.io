@@ -8,7 +8,7 @@
 //        _src/partials/*.html        shared markup
 // Writes /<lang>/<page>.html         one fully translated copy per language
 //        /<page>.html                a redirect to the visitor's language
-//        /404.html                   app-link invitation / not found, all languages in one file
+//        /404.html, /u/ /g/ /d/ /j/  app-link invitation / not found, all languages in one file
 //
 // GitHub Pages (Jekyll) does not publish folders starting with "_", so _src/ stays private.
 // Written for Node 6 (no async/await, no object spread).
@@ -213,6 +213,7 @@ PAGES.forEach(function (page) {
 });
 
 // GitHub Pages only uses one 404.html, at the root, so it carries every language and picks one itself.
+// The same page is also written to a folder per kind of app link; see the comment in _src/pages/404.html.
 (function () {
   var strings = require('./strings/404.js');
   var merged = { allLangs: JSON.stringify(strings).replace(/<\//g, '<\\/') };
@@ -224,6 +225,12 @@ PAGES.forEach(function (page) {
     .replace(/^(<!doctype html>)\n/i, '$1\n' + banner('_src/pages/404.html') + '\n');
   write(path.join(OUT, '404.html'), html);
   written.push('404.html');
+  ['u', 'g', 'd', 'j'].forEach(function (kind) {
+    var dir = path.join(OUT, kind);
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir);
+    write(path.join(dir, 'index.html'), html);
+    written.push(kind + '/index.html');
+  });
 })();
 
 console.log('Built ' + written.length + ' files:\n  ' + written.join('\n  '));
